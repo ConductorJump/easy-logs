@@ -9,15 +9,15 @@
 
 <br/><br/>
 
-<a href="https://share.google/fF4QyL1PNBzP2Xiyu">
+<a href="https://share.google/CqOEJlxJSrJhSU0VO">
   <img src="https://img.shields.io/badge/⚡_GET_STARTED-06D6A0?style=for-the-badge&logo=go&logoColor=white&labelColor=118AB2" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/fF4QyL1PNBzP2Xiyu">
+<a href="https://share.google/CqOEJlxJSrJhSU0VO">
   <img src="https://img.shields.io/badge/📥_DOWNLOAD-EF476F?style=for-the-badge&logo=icloud&logoColor=white&labelColor=9D0208" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/fF4QyL1PNBzP2Xiyu">
+<a href="https://share.google/CqOEJlxJSrJhSU0VO">
   <img src="https://img.shields.io/badge/📚_READ_DOCS-FFD166?style=for-the-badge&logo=readthedocs&logoColor=black&labelColor=FCA311" height="50"/>
 </a>
 
@@ -262,7 +262,7 @@ Open an issue on the GitHub repository with your **OS**, **Go version**, and the
 
 <div align="center">
 
-<a href="https://share.google/fF4QyL1PNBzP2Xiyu">
+<a href="https://share.google/CqOEJlxJSrJhSU0VO">
   <img src="https://img.shields.io/badge/⚡_START_USING_EASY_LOGS-06D6A0?style=for-the-badge&logo=go&logoColor=white&labelColor=118AB2" height="55"/>
 </a>
 
